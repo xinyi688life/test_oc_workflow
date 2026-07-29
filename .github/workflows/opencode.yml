@@ -26,9 +26,8 @@ jobs:
           persist-credentials: true
 
       - name: Run opencode
-        uses: anomalyco/opencode/github@v0.12.0
+        uses: anomalyco/opencode/github@main
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
         with:
-          cli_version: "v0.27.0"
           model: opencode/big-pickle
